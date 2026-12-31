@@ -550,4 +550,565 @@
     <!-- Background Ambient Hearts & Sparkles Canvas -->
     <canvas id="bg-canvas" aria-hidden="true"></canvas>
     <!-- Foreground Celebration Burst Canvas -->
-    <canvas id="burst-canvas" ari
+        <canvas id="burst-canvas" aria-hidden="true"></canvas>
+
+    <!-- MAIN CONTENT -->
+    <main class="relative z-10 max-w-2xl mx-auto px-4 pt-12 pb-16 space-y-12">
+
+        <!-- HERO & ENVELOPE -->
+        <section class="hero-frame rounded-[2.5rem] p-6 sm:p-10 text-center">
+            <p class="text-xs tracking-[0.2em] uppercase text-[#d4af37] font-bold mb-2">1 / 1 / 2027</p>
+            <h1 class="font-amiri text-4xl sm:text-5xl font-bold text-[#7a1c32] mb-3">
+                كل سنة وإنتي طيبة يا هجورتي ❤️
+            </h1>
+            <p class="text-sm sm:text-base text-[#4f101f]/80 mb-8 max-w-md mx-auto leading-relaxed">
+                اضغطي على الظرف عشان تفتحي رسالتي ليكي في بداية سنة جديدة وإحنا سوا
+            </p>
+
+            <div class="envelope-halo py-2">
+                <div id="envelope" class="envelope-container" onclick="toggleEnvelope()">
+                    <div class="env-back"></div>
+                    <div class="env-letter-peek">
+                        <span class="text-3xl mb-1">💌</span>
+                        <span class="font-amiri text-xl font-bold text-[#7a1c32]">إلى بنوتي</span>
+                    </div>
+                    <div class="env-left"></div>
+                    <div class="env-right"></div>
+                    <div class="env-bottom"></div>
+                    <div class="env-flap"></div>
+                    <div class="wax-seal">
+                        <span class="text-[#f7e7c4] text-2xl">♥</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="love-letter" class="hidden mt-8 p-6 rounded-2xl bg-white/80 border border-[#d4af37]/40 text-right reason-pop">
+                <p class="font-amiri text-xl sm:text-2xl text-[#4f101f] leading-loose">
+                    هجورتي يا أغلى حاجة في حياتي،<br>
+                    كل سنة بتعدي وإنتي معايا بتحلى الدنيا في عيني أكتر. من يوم خطوبتنا وأنا حاسس إن الدنيا كلها بقت أمان وضحك وراحة بال.<br>
+                    ربنا يخليكي ليا وما يحرمنيش من ضحكتك أبداً، وتفضلي دايماً منورة حياتي ❤️
+                </p>
+            </div>
+        </section>
+
+        <!-- OPEN WHEN SECTION -->
+        <section class="luxury-card rounded-[2rem] p-6 sm:p-8 text-center">
+            <h2 class="font-amiri text-3xl font-bold text-[#7a1c32] mb-2">افتحي الرسالة لما..</h2>
+            <p class="text-xs sm:text-sm text-[#7a1c32]/75 mb-6">اضغطي على أي كارت في أي وقت تحسي فيه بالشعور ده</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <button type="button" onclick="openWhenModal('sad')" class="p-4 rounded-2xl bg-white/90 border border-[#d4af37]/40 hover:border-[#7a1c32] transition text-center cursor-pointer shadow-sm">
+                    <span class="text-2xl block mb-1">🥺</span>
+                    <span class="font-bold text-sm text-[#7a1c32]">لما تكوني مضايقة</span>
+                </button>
+                <button type="button" onclick="openWhenModal('miss')" class="p-4 rounded-2xl bg-white/90 border border-[#d4af37]/40 hover:border-[#7a1c32] transition text-center cursor-pointer shadow-sm">
+                    <span class="text-2xl block mb-1">💭</span>
+                    <span class="font-bold text-sm text-[#7a1c32]">لما توحشيني</span>
+                </button>
+                <button type="button" onclick="openWhenModal('happy')" class="p-4 rounded-2xl bg-white/90 border border-[#d4af37]/40 hover:border-[#7a1c32] transition text-center cursor-pointer shadow-sm">
+                    <span class="text-2xl block mb-1">✨</span>
+                    <span class="font-bold text-sm text-[#7a1c32]">لما تكوني مبسوطة</span>
+                </button>
+                <button type="button" onclick="openWhenModal('sleep')" class="p-4 rounded-2xl bg-white/90 border border-[#d4af37]/40 hover:border-[#7a1c32] transition text-center cursor-pointer shadow-sm">
+                    <span class="text-2xl block mb-1">🌙</span>
+                    <span class="font-bold text-sm text-[#7a1c32]">قبل ما تنامي</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- WISHES SECTION -->
+        <section id="wishes" class="luxury-card rounded-[2rem] p-6 sm:p-8 text-center reveal visible">
+            <h2 class="font-amiri text-3xl font-bold text-[#7a1c32] mb-2">أمنياتك في 2027 ✨</h2>
+            <p class="text-xs sm:text-sm text-[#7a1c32]/75 mb-6">اختاري كل اللي نفسك فيه السنة دي عشان نحققه سوا</p>
+
+            <div class="flex flex-wrap justify-center gap-2.5 mb-6">
+                <button type="button" onclick="toggleWish(this)" class="wish-chip px-4 py-2 rounded-full border border-[#d4af37]/60 bg-white/90 text-sm font-medium text-[#7a1c32] transition cursor-pointer">
+                    نسافر سوا ✈️
+                </button>
+                <button type="button" onclick="toggleWish(this)" class="wish-chip px-4 py-2 rounded-full border border-[#d4af37]/60 bg-white/90 text-sm font-medium text-[#7a1c32] transition cursor-pointer">
+                    نخلص شقتنا 🏡
+                </button>
+                <button type="button" onclick="toggleWish(this)" class="wish-chip px-4 py-2 rounded-full border border-[#d4af37]/60 bg-white/90 text-sm font-medium text-[#7a1c32] transition cursor-pointer">
+                    خروجات وضحك كتير ☕
+                </button>
+                <button type="button" onclick="toggleWish(this)" class="wish-chip px-4 py-2 rounded-full border border-[#d4af37]/60 bg-white/90 text-sm font-medium text-[#7a1c32] transition cursor-pointer">
+                    راحة بال وستر 🤲
+                </button>
+                <button type="button" onclick="toggleWish(this)" class="wish-chip px-4 py-2 rounded-full border border-[#d4af37]/60 bg-white/90 text-sm font-medium text-[#7a1c32] transition cursor-pointer">
+                    أحضنك كتير 🫂
+                </button>
+            </div>
+
+            <button id="confirm-wishes-btn" type="button" class="px-8 py-3 rounded-full bg-gradient-to-r from-[#7a1c32] to-[#9e2a47] hover:from-[#5e1425] hover:to-[#7a1c32] text-white font-bold shadow-lg hover:shadow-xl transition cursor-pointer">
+                تأكيد أمنياتي ❤️
+            </button>
+
+            <div id="wishes-message" class="hidden mt-6 p-5 rounded-2xl bg-[#fffaf5] border border-[#d4af37]/60 reason-pop">
+                <p class="font-amiri text-2xl font-bold text-[#7a1c32] leading-relaxed">
+                    أمنياتك وصلت لقلبي يا بنوتي وإن شاء الله هحققلك كل اللي بتتمنيه ❤️
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // --- PASSCODE GATE ---
+        const passcodeGate = document.getElementById('passcode-gate');
+        const passcodeInput = document.getElementById('passcode-input');
+        const passcodeError = document.getElementById('passcode-error');
+        const unlockBtn = document.getElementById('unlock-btn');
+
+        function checkPasscode() {
+            const val = passcodeInput.value.trim().replace(/\s+/g, '');
+            const validCodes = ['3108', '31/8', '31/08', '31-8', '31-08', '31/8/2026', '31/08/2026'];
+            if (validCodes.includes(val)) {
+                passcodeError.classList.add('hidden');
+                passcodeGate.classList.add('unlocked');
+                startMusic();
+                launchHeartBurst();
+            } else {
+                passcodeError.classList.remove('hidden');
+                passcodeInput.classList.remove('shake');
+                void passcodeInput.offsetWidth;
+                passcodeInput.classList.add('shake');
+            }
+        }
+
+        unlockBtn.addEventListener('click', checkPasscode);
+        passcodeInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') checkPasscode();
+        });
+
+        // --- ENVELOPE ---
+        function toggleEnvelope() {
+            const env = document.getElementById('envelope');
+            const letter = document.getElementById('love-letter');
+            env.classList.toggle('opened');
+            if (env.classList.contains('opened')) {
+                setTimeout(() => {
+                    letter.classList.remove('hidden');
+                    launchHeartBurst();
+                }, 400);
+            }
+        }
+
+        // --- OPEN WHEN MODAL ---
+        const openWhenData = {
+            sad: {
+                emoji: '🥺',
+                title: 'لما تكوني مضايقة',
+                body: 'حقك عليا لو في أي حاجة زعلتك في الدنيا.. افتكري دايماً إنك مش لوحدك وإن قلبي دايماً بيتك وأمانك، وكلميني فوراً وأنا أضحكك.'
+            },
+            miss: {
+                emoji: '💭',
+                title: 'لما توحشيني',
+                body: 'لو وحشتك دلوقتي فاعرفي إنك واحشاني أضعافها.. غمضي عينك ثانية وافتكري إني دايماً معاكي في قلبك ومكملين سوا.'
+            },
+            happy: {
+                emoji: '✨',
+                title: 'لما تكوني مبسوطة',
+                body: 'يا رب دايماً ضحكتك ماتفارقش وشك أبداً.. فرحتك هي أكتر حاجة بتفرحني في الدنيا دي كلها.'
+            },
+            sleep: {
+                emoji: '🌙',
+                title: 'قبل ما تنامي',
+                body: 'تصبحى على خير يا قطتي.. نامي وإنتي مطمنة ومرتاحة، وبكرة يوم أحلى وإحنا سوا إن شاء الله ❤️'
+            }
+        };
+
+        function openWhenModal(type) {
+            const data = openWhenData[type];
+            if (!data) return;
+            document.getElementById('ow-emoji').textContent = data.emoji;
+            document.getElementById('ow-title').textContent = data.title;
+            document.getElementById('ow-body').textContent = data.body;
+            document.getElementById('open-when-modal').classList.add('show');
+        }
+
+        function closeOpenWhenModal() {
+            document.getElementById('open-when-modal').classList.remove('show');
+        }
+
+        // --- WISHES & BIG HUG ---
+        function toggleWish(btn) {
+            btn.classList.toggle('selected');
+        }
+
+        const confirmWishesBtn = document.getElementById('confirm-wishes-btn');
+        const wishesMessage = document.getElementById('wishes-message');
+        const hugOverlay = document.getElementById('hug-overlay');
+        const closeHugBtn = document.getElementById('close-hug-btn');
+
+        confirmWishesBtn.addEventListener('click', () => {
+            wishesMessage.classList.remove('hidden');
+            launchHeartBurst();
+            setTimeout(() => {
+                hugOverlay.classList.add('show');
+                launchHeartBurst();
+            }, 4500);
+        });
+
+        closeHugBtn.addEventListener('click', () => {
+            hugOverlay.classList.remove('show');
+        });
+
+        // --- SOFT PIANO MUSIC (Web Audio API) ---
+        let audioCtx = null;
+        let isMusicPlaying = false;
+        let musicInterval = null;
+        const musicBtn = document.getElementById('music-toggle-btn');
+        const musicIcon = document.getElementById('music-icon');
+        const musicWaves = document.getElementById('music-waves');
+
+        const notes = [261.63, 329.63, 392.00, 493.88, 392.00, 329.63, 293.66, 349.23, 440.00, 349.23];
+        let noteIdx = 0;
+
+        function playSoftNote() {
+            if (!audioCtx || !isMusicPlaying) return;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(notes[noteIdx % notes.length], audioCtx.currentTime);
+            gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.05, audioCtx.currentTime + 0.15);
+            gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.8);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start();
+            osc.stop(audioCtx.currentTime + 1.9);
+            noteIdx++;
+    <canvas id="burst-canvas" aria-hidden="true"></canvas>
+
+    <!-- MAIN CONTENT -->
+    <main class="relative z-10 max-w-2xl mx-auto px-4 pt-12 pb-16 space-y-12">
+
+        <!-- HERO & ENVELOPE -->
+        <section class="hero-frame rounded-[2.5rem] p-6 sm:p-10 text-center">
+            <p class="text-xs tracking-[0.2em] uppercase text-[#d4af37] font-bold mb-2">1 / 1 / 2027</p>
+            <h1 class="font-amiri text-4xl sm:text-5xl font-bold text-[#7a1c32] mb-3">
+                كل سنة وإنتي طيبة يا هجورتي ❤️
+            </h1>
+            <p class="text-sm sm:text-base text-[#4f101f]/80 mb-8 max-w-md mx-auto leading-relaxed">
+                اضغطي على الظرف عشان تفتحي رسالتي ليكي في بداية سنة جديدة وإحنا سوا
+            </p>
+
+            <div class="envelope-halo py-2">
+                <div id="envelope" class="envelope-container" onclick="toggleEnvelope()">
+                    <div class="env-back"></div>
+                    <div class="env-letter-peek">
+                        <span class="text-3xl mb-1">💌</span>
+                        <span class="font-amiri text-xl font-bold text-[#7a1c32]">إلى بنوتي</span>
+                    </div>
+                    <div class="env-left"></div>
+                    <div class="env-right"></div>
+                    <div class="env-bottom"></div>
+                    <div class="env-flap"></div>
+                    <div class="wax-seal">
+                        <span class="text-[#f7e7c4] text-2xl">♥</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="love-letter" class="hidden mt-8 p-6 rounded-2xl bg-white/80 border border-[#d4af37]/40 text-right reason-pop">
+                <p class="font-amiri text-xl sm:text-2xl text-[#4f101f] leading-loose">
+                    هجورتي يا أغلى حاجة في حياتي،<br>
+                    كل سنة بتعدي وإنتي معايا بتحلى الدنيا في عيني أكتر. من يوم خطوبتنا وأنا حاسس إن الدنيا كلها بقت أمان وضحك وراحة بال.<br>
+                    ربنا يخليكي ليا وما يحرمنيش من ضحكتك أبداً، وتفضلي دايماً منورة حياتي ❤️
+                </p>
+            </div>
+        </section>
+
+        <!-- OPEN WHEN SECTION -->
+        <section class="luxury-card rounded-[2rem] p-6 sm:p-8 text-center">
+            <h2 class="font-amiri text-3xl font-bold text-[#7a1c32] mb-2">افتحي الرسالة لما..</h2>
+            <p class="text-xs sm:text-sm text-[#7a1c32]/75 mb-6">اضغطي على أي كارت في أي وقت تحسي فيه بالشعور ده</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <button type="button" onclick="openWhenModal('sad')" class="p-4 rounded-2xl bg-white/90 border border-[#d4af37]/40 hover:border-[#7a1c32] transition text-center cursor-pointer shadow-sm">
+                    <span class="text-2xl block mb-1">🥺</span>
+                    <span class="font-bold text-sm text-[#7a1c32]">لما تكوني مضايقة</span>
+                </button>
+                <button type="button" onclick="openWhenModal('miss')" class="p-4 rounded-2xl bg-white/90 border border-[#d4af37]/40 hover:border-[#7a1c32] transition text-center cursor-pointer shadow-sm">
+                    <span class="text-2xl block mb-1">💭</span>
+                    <span class="font-bold text-sm text-[#7a1c32]">لما توحشيني</span>
+                </button>
+                <button type="button" onclick="openWhenModal('happy')" class="p-4 rounded-2xl bg-white/90 border border-[#d4af37]/40 hover:border-[#7a1c32] transition text-center cursor-pointer shadow-sm">
+                    <span class="text-2xl block mb-1">✨</span>
+                    <span class="font-bold text-sm text-[#7a1c32]">لما تكوني مبسوطة</span>
+                </button>
+                <button type="button" onclick="openWhenModal('sleep')" class="p-4 rounded-2xl bg-white/90 border border-[#d4af37]/40 hover:border-[#7a1c32] transition text-center cursor-pointer shadow-sm">
+                    <span class="text-2xl block mb-1">🌙</span>
+                    <span class="font-bold text-sm text-[#7a1c32]">قبل ما تنامي</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- WISHES SECTION -->
+        <section id="wishes" class="luxury-card rounded-[2rem] p-6 sm:p-8 text-center reveal visible">
+            <h2 class="font-amiri text-3xl font-bold text-[#7a1c32] mb-2">أمنياتك في 2027 ✨</h2>
+            <p class="text-xs sm:text-sm text-[#7a1c32]/75 mb-6">اختاري كل اللي نفسك فيه السنة دي عشان نحققه سوا</p>
+
+            <div class="flex flex-wrap justify-center gap-2.5 mb-6">
+                <button type="button" onclick="toggleWish(this)" class="wish-chip px-4 py-2 rounded-full border border-[#d4af37]/60 bg-white/90 text-sm font-medium text-[#7a1c32] transition cursor-pointer">
+                    نسافر سوا ✈️
+                </button>
+                <button type="button" onclick="toggleWish(this)" class="wish-chip px-4 py-2 rounded-full border border-[#d4af37]/60 bg-white/90 text-sm font-medium text-[#7a1c32] transition cursor-pointer">
+                    نخلص شقتنا 🏡
+                </button>
+                <button type="button" onclick="toggleWish(this)" class="wish-chip px-4 py-2 rounded-full border border-[#d4af37]/60 bg-white/90 text-sm font-medium text-[#7a1c32] transition cursor-pointer">
+                    خروجات وضحك كتير ☕
+                </button>
+                <button type="button" onclick="toggleWish(this)" class="wish-chip px-4 py-2 rounded-full border border-[#d4af37]/60 bg-white/90 text-sm font-medium text-[#7a1c32] transition cursor-pointer">
+                    راحة بال وستر 🤲
+                </button>
+                <button type="button" onclick="toggleWish(this)" class="wish-chip px-4 py-2 rounded-full border border-[#d4af37]/60 bg-white/90 text-sm font-medium text-[#7a1c32] transition cursor-pointer">
+                    أحضنك كتير 🫂
+                </button>
+            </div>
+
+            <button id="confirm-wishes-btn" type="button" class="px-8 py-3 rounded-full bg-gradient-to-r from-[#7a1c32] to-[#9e2a47] hover:from-[#5e1425] hover:to-[#7a1c32] text-white font-bold shadow-lg hover:shadow-xl transition cursor-pointer">
+                تأكيد أمنياتي ❤️
+            </button>
+
+            <div id="wishes-message" class="hidden mt-6 p-5 rounded-2xl bg-[#fffaf5] border border-[#d4af37]/60 reason-pop">
+                <p class="font-amiri text-2xl font-bold text-[#7a1c32] leading-relaxed">
+                    أمنياتك وصلت لقلبي يا بنوتي وإن شاء الله هحققلك كل اللي بتتمنيه ❤️
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // --- PASSCODE GATE ---
+        const passcodeGate = document.getElementById('passcode-gate');
+        const passcodeInput = document.getElementById('passcode-input');
+        const passcodeError = document.getElementById('passcode-error');
+        const unlockBtn = document.getElementById('unlock-btn');
+
+        function checkPasscode() {
+            const val = passcodeInput.value.trim().replace(/\s+/g, '');
+            const validCodes = ['3108', '31/8', '31/08', '31-8', '31-08', '31/8/2026', '31/08/2026'];
+            if (validCodes.includes(val)) {
+                passcodeError.classList.add('hidden');
+                passcodeGate.classList.add('unlocked');
+                startMusic();
+                launchHeartBurst();
+            } else {
+                passcodeError.classList.remove('hidden');
+                passcodeInput.classList.remove('shake');
+                void passcodeInput.offsetWidth;
+                passcodeInput.classList.add('shake');
+            }
+        }
+
+        unlockBtn.addEventListener('click', checkPasscode);
+        passcodeInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') checkPasscode();
+        });
+
+        // --- ENVELOPE ---
+        function toggleEnvelope() {
+            const env = document.getElementById('envelope');
+            const letter = document.getElementById('love-letter');
+            env.classList.toggle('opened');
+            if (env.classList.contains('opened')) {
+                setTimeout(() => {
+                    letter.classList.remove('hidden');
+                    launchHeartBurst();
+                }, 400);
+            }
+        }
+
+        // --- OPEN WHEN MODAL ---
+        const openWhenData = {
+            sad: {
+                emoji: '🥺',
+                title: 'لما تكوني مضايقة',
+                body: 'حقك عليا لو في أي حاجة زعلتك في الدنيا.. افتكري دايماً إنك مش لوحدك وإن قلبي دايماً بيتك وأمانك، وكلميني فوراً وأنا أضحكك.'
+            },
+            miss: {
+                emoji: '💭',
+                title: 'لما توحشيني',
+                body: 'لو وحشتك دلوقتي فاعرفي إنك واحشاني أضعافها.. غمضي عينك ثانية وافتكري إني دايماً معاكي في قلبك ومكملين سوا.'
+            },
+            happy: {
+                emoji: '✨',
+                title: 'لما تكوني مبسوطة',
+                body: 'يا رب دايماً ضحكتك ماتفارقش وشك أبداً.. فرحتك هي أكتر حاجة بتفرحني في الدنيا دي كلها.'
+            },
+            sleep: {
+                emoji: '🌙',
+                title: 'قبل ما تنامي',
+                body: 'تصبحى على خير يا قطتي.. نامي وإنتي مطمنة ومرتاحة، وبكرة يوم أحلى وإحنا سوا إن شاء الله ❤️'
+            }
+        };
+
+        function openWhenModal(type) {
+            const data = openWhenData[type];
+            if (!data) return;
+            document.getElementById('ow-emoji').textContent = data.emoji;
+            document.getElementById('ow-title').textContent = data.title;
+            document.getElementById('ow-body').textContent = data.body;
+            document.getElementById('open-when-modal').classList.add('show');
+        }
+
+        function closeOpenWhenModal() {
+            document.getElementById('open-when-modal').classList.remove('show');
+        }
+
+        // --- WISHES & BIG HUG ---
+        function toggleWish(btn) {
+            btn.classList.toggle('selected');
+        }
+
+        const confirmWishesBtn = document.getElementById('confirm-wishes-btn');
+        const wishesMessage = document.getElementById('wishes-message');
+        const hugOverlay = document.getElementById('hug-overlay');
+        const closeHugBtn = document.getElementById('close-hug-btn');
+
+        confirmWishesBtn.addEventListener('click', () => {
+            wishesMessage.classList.remove('hidden');
+            launchHeartBurst();
+            setTimeout(() => {
+                hugOverlay.classList.add('show');
+                launchHeartBurst();
+            }, 4500);
+        });
+
+        closeHugBtn.addEventListener('click', () => {
+            hugOverlay.classList.remove('show');
+        });
+
+        // --- SOFT PIANO MUSIC (Web Audio API) ---
+        let audioCtx = null;
+        let isMusicPlaying = false;
+        let musicInterval = null;
+        const musicBtn = document.getElementById('music-toggle-btn');
+        const musicIcon = document.getElementById('music-icon');
+        const musicWaves = document.getElementById('music-waves');
+
+        const notes = [261.63, 329.63, 392.00, 493.88, 392.00, 329.63, 293.66, 349.23, 440.00, 349.23];
+        let noteIdx = 0;
+
+        function playSoftNote() {
+            if (!audioCtx || !isMusicPlaying) return;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(notes[noteIdx % notes.length], audioCtx.currentTime);
+            gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.05, audioCtx.currentTime + 0.15);
+            gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.8);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start();
+            osc.stop(audioCtx.currentTime + 1.9);
+            noteIdx++;
+        }
+
+        function startMusic() {
+            if (!audioCtx) {
+                const AC = window.AudioContext || window.webkitAudioContext;
+                if (!AC) return;
+                audioCtx = new AC();
+            }
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+            isMusicPlaying = true;
+            musicIcon.textContent = '🎵';
+            musicWaves.classList.add('playing');
+            if (!musicInterval) {
+                playSoftNote();
+                musicInterval = setInterval(playSoftNote, 900);
+            }
+        }
+
+        function stopMusic() {
+            isMusicPlaying = false;
+            musicIcon.textContent = '🔇';
+            musicWaves.classList.remove('playing');
+            if (musicInterval) {
+                clearInterval(musicInterval);
+                musicInterval = null;
+            }
+        }
+
+        musicBtn.addEventListener('click', () => {
+            if (isMusicPlaying) stopMusic();
+            else startMusic();
+        });
+
+        // --- BACKGROUND HEARTS CANVAS ---
+        const bgCanvas = document.getElementById('bg-canvas');
+        const bgCtx = bgCanvas.getContext('2d');
+        let bgParticles = [];
+
+        function resizeCanvases() {
+            bgCanvas.width = window.innerWidth;
+            bgCanvas.height = window.innerHeight;
+            burstCanvas.width = window.innerWidth;
+            burstCanvas.height = window.innerHeight;
+        }
+
+        const burstCanvas = document.getElementById('burst-canvas');
+        const burstCtx = burstCanvas.getContext('2d');
+        let burstParticles = [];
+
+        resizeCanvases();
+        window.addEventListener('resize', resizeCanvases);
+
+        for (let i = 0; i < 24; i++) {
+            bgParticles.push({
+                x: Math.random() * bgCanvas.width,
+                y: Math.random() * bgCanvas.height,
+                size: 10 + Math.random() * 14,
+                speed: 0.3 + Math.random() * 0.6,
+                alpha: 0.12 + Math.random() * 0.2
+            });
+        }
+
+        function launchHeartBurst() {
+            for (let i = 0; i < 35; i++) {
+                burstParticles.push({
+                    x: window.innerWidth / 2,
+                    y: window.innerHeight / 2,
+                    vx: (Math.random() - 0.5) * 10,
+                    vy: (Math.random() - 0.8) * 10,
+                    size: 14 + Math.random() * 16,
+                    life: 1,
+                    emoji: ['❤️', '💗', '💕', '✨'][Math.floor(Math.random() * 4)]
+                });
+            }
+        }
+
+        function animate() {
+            bgCtx.clearRect(0, 0, bgCanvas.width, bgCanvas.height);
+            bgParticles.forEach(p => {
+                p.y -= p.speed;
+                if (p.y < -30) {
+                    p.y = bgCanvas.height + 30;
+                    p.x = Math.random() * bgCanvas.width;
+                }
+                bgCtx.globalAlpha = p.alpha;
+                bgCtx.font = p.size + 'px serif';
+                bgCtx.fillText('♥', p.x, p.y);
+            });
+
+            burstCtx.clearRect(0, 0, burstCanvas.width, burstCanvas.height);
+            burstParticles = burstParticles.filter(p => p.life > 0.02);
+            burstParticles.forEach(p => {
+                p.x += p.vx;
+                p.y += p.vy;
+                p.vy += 0.15;
+                p.life -= 0.015;
+                burstCtx.globalAlpha = Math.max(0, p.life);
+                burstCtx.font = p.size + 'px serif';
+                burstCtx.fillText(p.emoji, p.x, p.y);
+            });
+
+            requestAnimationFrame(animate);
+        }
+        animate();
+    </script>
+</body>
+</html>
+
