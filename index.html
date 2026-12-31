@@ -551,3 +551,894 @@
     <canvas id="bg-canvas" aria-hidden="true"></canvas>
     <!-- Foreground Celebration Burst Canvas -->
     <canvas id="burst-canvas" ari
+<span>جوه الظرف رسالة ومفاجآت كتير أوي معمولة مخصوص عشانك</span>
+            </div>
+
+            <!-- Interactive Envelope with Warm Halo -->
+            <div class="envelope-halo flex justify-center">
+                <div id="envelope" class="envelope-container relative z-10" role="button" tabindex="0" aria-label="اضغطي لفتح الظرف">
+                    <div class="env-back"></div>
+                    <div class="env-letter-peek">
+                        <span class="font-amiri text-[#d4af37] text-lg font-bold">إلى بنوتي حبيبتي</span>
+                        <span class="text-[#7a1c32] text-sm mt-1">هجورتي ❤️</span>
+                    </div>
+                    <div class="env-left"></div>
+                    <div class="env-right"></div>
+                    <div class="env-bottom"></div>
+                    <div class="env-flap"></div>
+                    <div class="wax-seal" aria-hidden="true">
+                        <svg class="w-7 h-7 text-[#f7e7c4]" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <button id="open-envelope-btn" class="mt-8 px-8 py-3 rounded-full bg-gradient-to-r from-[#7a1c32] to-[#9e2a47] hover:from-[#5e1425] hover:to-[#7a1c32] text-white text-sm sm:text-base font-medium shadow-lg hover:shadow-xl transition transform active:scale-95 cursor-pointer inline-flex items-center gap-2">
+                <span>افتحي الظرف وشوفي مفاجأتك 💌</span>
+            </button>
+
+            <p class="mt-4 text-[11px] sm:text-xs text-[#7a1c32]/65 font-medium">
+                اضغطي على ختم القلب أو الزرار اللي فوق ✨
+            </p>
+        </section>
+
+        <!-- Opened Romantic Letter Card -->
+        <div id="letter-card" class="hidden w-full mt-10 luxury-card rounded-3xl p-6 sm:p-10 text-right relative overflow-hidden transition-all duration-700 opacity-0 translate-y-6">
+                <div class="absolute top-3 right-5 text-[#d4af37]/60 text-2xl select-none">❦</div>
+                <div class="absolute top-3 left-5 text-[#d4af37]/60 text-2xl select-none" style="transform:scaleX(-1)">❦</div>
+
+                <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-[#7a1c32] text-center mb-6">
+                    بنوتي حبيبتي.. قطتي وهجورتي ❤️
+                </h2>
+
+                <div class="font-amiri text-lg sm:text-[1.32rem] leading-[2.15] text-[#4f101f] space-y-4">
+                    <p>
+                        كل سنة وإنتي طيبة وبألف خير، وكل سنة وإنتي منورة دنيتي ومالية حياتي حب وضحك وراحة بال.
+                    </p>
+                    <p>
+                        عارفة يا هجورتي؟ أنا مابقتش مصدق إن عيد ميلادك جاي مع أول يوم في السنة الجديدة.. يوم 1/1. بس لما بقعد أفكر فيها بلاقي إن دي مش صدفة أبداً، عشان إنتي فعلاً أجمل بداية وأحلى حاجة حصلتلي في حياتي كلها. الناس كلها بتستنى السنة الجديدة عشان تفتح صفحة بيضا وتكتب أحلامها وتتمنى أمنيات، وأنا من ساعة ما شوفتك وأحلامي كلها بقت إنتي.. وكل ما أفتكر اليوم ده واللحظة اللي شوفت فيها وشك اللي منور حياتي، بحس إني اتولدت من جديد. ومن يوم خطوبتنا وإحنا سوا، وأنا حاسس إن الدنيا كلها بتضحكلي وإن ربنا عوضني بيكي عن أي حاجة.
+                    </p>
+                    <p>
+                        أنا عايزك تعرفي إني بحبك أوي.. بحبك بطريقة أكبر من إن كلام أو موقع أو رسالة توصفها. بحب تفاصيلك الصغيرة اللي ممكن إنتي نفسك مابتاخديش بالك منها: بحب طيبة قلبك اللي بتبان في كلامك، بحب خوفك عليا واهتمامك بيا، بحب ضحكتك اللي بتهون عليا تعب اليوم كله، وبحب حتى دلعك وشقاوتك وزعلك اللي بيخلص بكلمة حلوة.
+                    </p>
+                    <p>
+                        شكراً يا قطتي على إنك دايماً جنبي، وشكراً على إنك السند والحضن الأمان اللي برجعله في الآخر لما الدنيا تضيق بيا. وجودك في حياتي بيطمني وبيخليني أقوى، وبيخليني أشتغل وأتعب عشان أعملك كل اللي بتحلمي بيه وأشوفك دايماً مبسوطة ومرتاحة. أنا بحلم باليوم اللي يجمعنا فيه بيت واحد، نصحى فيه سوا، ونبني حياتنا طوبة طوبة بحب ومودة، وأشوفك قدامي مش بس خطيبتي وبنوتي.. لأ، مراتي وحبيبتي وشريكة عمري كله وأم عيالي بإذن الله.
+                    </p>
+                    <p>
+                        في يوم عيد ميلادك وفي أول يوم في السنة الجديدة، بدعي ربنا من قلبي إنه يحققلك كل اللي بتتمنيه، ويريح بالك، ويبعد عنك أي حزن أو تعب، ويفضل ضحكتك منورة وشك الحلو ده دايماً. بدعي ربنا يباركلنا في حبنا، ويديمك ليا نعمة في حياتي، ويقدرني إني دايماً أكونلك الظهر والسند والسبب في ضحكتك.
+                    </p>
+                    <p class="text-2xl sm:text-3xl font-bold text-[#7a1c32] text-center pt-3">
+                        كل سنة وإنتي لقلبي أقرب، ولروحي أدفى، وكل سنة وإحنا سوا ومكملين مع بعض العمر كله. بحبك أوي أوي يا هجورتي.. وعقبال مليون سنة وإنتي في حضني وبألف خير. ❤️
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-3 mt-8">
+                    <button onclick="launchHeartBurst()" class="px-6 py-2.5 rounded-full bg-gradient-to-r from-[#7a1c32] to-[#9e2a47] text-white text-sm font-medium shadow-md hover:shadow-lg transition cursor-pointer">
+                        ابعتي قلوب تاني 💕
+                    </button>
+                    <a href="#memories" class="px-6 py-2.5 rounded-full bg-white border border-[#d4af37]/60 text-[#7a1c32] text-sm font-medium shadow-sm hover:bg-[#f9ebe9] transition">
+                        كمّلي لتحت وشوفي مفاجآتك ↓
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVERYTHING BELOW IS HIDDEN UNTIL THE ENVELOPE IS OPENED -->
+        <div id="inside-envelope-content" class="hidden space-y-12 opacity-0 transition-all duration-1000">
+
+        <!-- ===================================================== -->
+        <!-- SECTION 3: RICH MEMORIES, COUNTER, SINGLE-CARD & TIMELINE -->
+        <!-- ===================================================== -->
+        <section id="memories" class="space-y-12 reveal visible">
+            <!-- LIVE COUNTER SINCE FIRST DAY I SAW YOU (26 June 2026) -->
+            <div class="luxury-card rounded-3xl p-6 sm:p-8 text-center">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f9ebe9] text-[#7a1c32] text-xs font-medium mb-3">
+                    <span>✦</span>
+                    <span>من أول يوم شفت وشك اللي دايماً منور حياتي</span>
+                    <span>✦</span>
+                </div>
+                <h2 class="font-amiri text-2xl sm:text-3xl font-bold text-[#7a1c32] mb-5">
+                    إحنا سوا من يوم 26 يونيو 2026 بقى لنا..
+                </h2>
+                <div class="grid grid-cols-4 gap-2 sm:gap-4 max-w-lg mx-auto" dir="ltr">
+                    <div class="bg-white/90 border border-[#d4af37]/40 rounded-2xl py-3 px-1 shadow-sm">
+                        <div id="cnt-days" class="text-2xl sm:text-3xl font-bold text-[#7a1c32]">0</div>
+                        <div class="text-[11px] sm:text-xs text-[#7a1c32]/75 mt-1">يوم</div>
+                    </div>
+                    <div class="bg-white/90 border border-[#d4af37]/40 rounded-2xl py-3 px-1 shadow-sm">
+                        <div id="cnt-hours" class="text-2xl sm:text-3xl font-bold text-[#7a1c32]">0</div>
+                        <div class="text-[11px] sm:text-xs text-[#7a1c32]/75 mt-1">ساعة</div>
+                    </div>
+                    <div class="bg-white/90 border border-[#d4af37]/40 rounded-2xl py-3 px-1 shadow-sm">
+                        <div id="cnt-mins" class="text-2xl sm:text-3xl font-bold text-[#7a1c32]">0</div>
+                        <div class="text-[11px] sm:text-xs text-[#7a1c32]/75 mt-1">دقيقة</div>
+                    </div>
+                    <div class="bg-white/90 border border-[#d4af37]/40 rounded-2xl py-3 px-1 shadow-sm">
+                        <div id="cnt-secs" class="text-2xl sm:text-3xl font-bold text-[#7a1c32]">0</div>
+                        <div class="text-[11px] sm:text-xs text-[#7a1c32]/75 mt-1">ثانية</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Single Card: "حاجات كتير بحبها فيكي" (Click to Reveal Next) -->
+            <div class="luxury-card rounded-3xl p-6 sm:p-9 text-center">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#f9ebe9] text-[#7a1c32] text-xs font-medium mb-3">
+                    <span>✦</span>
+                    <span>اضغطي وشوفي كل حاجة بحبها فيكي</span>
+                    <span>✦</span>
+                </div>
+                <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-[#7a1c32] mb-5">
+                    حاجات كتير بحبها فيكي 💗
+                </h2>
+
+                <div id="single-love-card" class="min-h-[150px] flex flex-col items-center justify-center bg-white/90 border border-[#d4af37]/45 rounded-2xl px-6 py-6 mb-6 shadow-inner">
+                    <span id="love-note-emoji" class="text-4xl mb-2">💗</span>
+                    <h3 id="love-note-title" class="font-amiri text-2xl sm:text-3xl font-bold text-[#7a1c32] mb-2">
+                        جاهزة تعرفي؟
+                    </h3>
+                    <p id="love-note-text" class="font-amiri text-lg sm:text-xl text-[#4f101f] leading-relaxed max-w-md">
+                        اضغطي على الزرار اللي تحت وكل ضغطة هتظهرلك حاجة من اللي بحبها فيكي ❤️
+                    </p>
+                    <span id="love-note-counter" class="mt-3 text-xs font-semibold text-[#d4af37] tracking-wider">
+                        0 / 20
+                    </span>
+                </div>
+
+                <button id="next-love-note-btn" type="button" class="px-8 py-3 rounded-full bg-gradient-to-r from-[#7a1c32] to-[#9e2a47] hover:from-[#5e1425] hover:to-[#7a1c32] text-white text-sm sm:text-base font-medium shadow-md hover:shadow-lg transition transform active:scale-95 cursor-pointer">
+                    اضغطي وشوفي اللي بعده 💗
+                </button>
+            </div>
+
+            <!-- Romantic Milestones Timeline -->
+            <div class="luxury-card rounded-3xl p-6 sm:p-9">
+                <div class="text-center mb-8">
+                    <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-[#7a1c32] mb-1">
+                        محطاتنا الحلوة سوا ✨
+                    </h2>
+                    <p class="text-xs sm:text-sm text-[#7a1c32]/75">
+                        حكاية بدت بحلوة، ولسه أجمل أيامها جاية
+                    </p>
+                </div>
+
+                <div class="relative border-r-2 border-[#d4af37]/50 pr-6 space-y-7 mr-2">
+                    <!-- Milestone 1 -->
+                    <div class="relative">
+                        <span class="absolute -right-[33px] top-1 w-4 h-4 rounded-full bg-[#7a1c32] border-2 border-[#d4af37] shadow"></span>
+                        <span class="text-xs font-semibold text-[#d4af37]">بداية الحكاية</span>
+                        <h3 class="font-amiri text-xl font-bold text-[#7a1c32]">بداية الحكاية</h3>
+                        <p class="text-sm text-[#4f101f]/85 mt-1">أول لحظة دخلتي فيها حياتي وبقت الأيام كلها ليها طعم ومعنى تاني.</p>
+                    </div>
+                    <!-- Milestone 2 (NEW: June 26, 2026) -->
+                    <div class="relative">
+                        <span class="absolute -right-[33px] top-1 w-4 h-4 rounded-full bg-[#7a1c32] border-2 border-[#d4af37] shadow"></span>
+                        <span class="text-xs font-semibold text-[#d4af37]">26 يونيو 2026</span>
+                        <h3 class="font-amiri text-xl font-bold text-[#7a1c32]">أول يوم شفت وشك اللي دايماً منور حياتي</h3>
+                        <p class="text-sm text-[#4f101f]/85 mt-1">اليوم اللي شفتك فيه بعيني واتأكدت إنك أجمل حاجة شفتها في حياتي.</p>
+                    </div>
+                    <!-- Milestone 3 -->
+                    <div class="relative">
+                        <span class="absolute -right-[33px] top-1 w-4 h-4 rounded-full bg-[#7a1c32] border-2 border-[#d4af37] shadow"></span>
+                        <span class="text-xs font-semibold text-[#d4af37]">31 أغسطس 2026</span>
+                        <h3 class="font-amiri text-xl font-bold text-[#7a1c32]">يوم خطوبتنا — أحلى يوم في عمري</h3>
+                        <p class="text-sm text-[#4f101f]/85 mt-1">اليوم اللي بقيتي فيه رسمياً خطيبتي وحبيبتي ونصي التاني قدام الدنيا كلها.</p>
+                    </div>
+                    <!-- Milestone 3 -->
+                    <div class="relative">
+                        <span class="absolute -right-[33px] top-1 w-4 h-4 rounded-full bg-[#d4af37] border-2 border-[#7a1c32] shadow animate-pulse"></span>
+                        <span class="text-xs font-semibold text-[#d4af37]">1 يناير 2027</span>
+                        <h3 class="font-amiri text-xl font-bold text-[#7a1c32]">عيد ميلادك وبداية سنة جديدة سوا</h3>
+                        <p class="text-sm text-[#4f101f]/85 mt-1">أول سنة جديدة وإحنا لبعض، وعيد ميلادك النهاردة هو أجمل عيد عندي.</p>
+                    </div>
+                    <!-- Milestone 4 -->
+                    <div class="relative">
+                        <span class="absolute -right-[33px] top-1 w-4 h-4 rounded-full bg-white border-2 border-[#d4af37] shadow"></span>
+                        <span class="text-xs font-semibold text-[#d4af37]">قريباً إن شاء الله</span>
+                        <h3 class="font-amiri text-xl font-bold text-[#7a1c32]">في بيتنا الواحد سوا 🏡❤️</h3>
+                        <p class="text-sm text-[#4f101f]/85 mt-1">أقرب حلم بدعي بيه كل يوم، وإن شاء الله يجمعنا على خير يا أجمل عروسة.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- OPEN WHEN LETTERS -->
+            <div class="luxury-card rounded-3xl p-6 sm:p-9 text-center">
+                <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-[#7a1c32] mb-2">
+                    رسائل "افتحيها لما..." 💌
+                </h2>
+                <p class="text-xs sm:text-sm text-[#7a1c32]/75 mb-6">
+                    كل ظرف من دول فيه رسالة مخصوص ليكي حسب حالتك
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <button type="button" onclick="openWhenLetter('sad')" class="p-5 rounded-2xl bg-white/90 border border-[#d4af37]/45 hover:border-[#7a1c32] hover:shadow-md transition text-center cursor-pointer">
+                        <span class="text-3xl block mb-2">🥺</span>
+                        <span class="font-amiri text-xl font-bold text-[#7a1c32]">افتحيها لما تكوني زعلانة</span>
+                    </button>
+                    <button type="button" onclick="openWhenLetter('miss')" class="p-5 rounded-2xl bg-white/90 border border-[#d4af37]/45 hover:border-[#7a1c32] hover:shadow-md transition text-center cursor-pointer">
+                        <span class="text-3xl block mb-2">💭</span>
+                        <span class="font-amiri text-xl font-bold text-[#7a1c32]">افتحيها لما توحشيني</span>
+                    </button>
+                    <button type="button" onclick="openWhenLetter('tired')" class="p-5 rounded-2xl bg-white/90 border border-[#d4af37]/45 hover:border-[#7a1c32] hover:shadow-md transition text-center cursor-pointer">
+                        <span class="text-3xl block mb-2">🤍</span>
+                        <span class="font-amiri text-xl font-bold text-[#7a1c32]">افتحيها لما تحسي إنك تعبانة</span>
+                    </button>
+                    <button type="button" onclick="openWhenLetter('happy')" class="p-5 rounded-2xl bg-white/90 border border-[#d4af37]/45 hover:border-[#7a1c32] hover:shadow-md transition text-center cursor-pointer">
+                        <span class="text-3xl block mb-2">🥰</span>
+                        <span class="font-amiri text-xl font-bold text-[#7a1c32]">افتحيها لما تكوني مبسوطة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- LOVE COUPONS -->
+            <div class="luxury-card rounded-3xl p-6 sm:p-9 text-center">
+                <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-[#7a1c32] mb-2">
+                    كوبونات حب مخصوص ليكي 🎟️
+                </h2>
+                <p class="text-xs sm:text-sm text-[#7a1c32]/75 mb-6">
+                    تقدري تستخدمي أي كوبون فيهم في أي وقت تحبيه.. وأنا عليا التنفيذ فوراً
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="coupon-ticket rounded-2xl p-5 flex flex-col justify-between gap-3" id="coupon-1">
+                        <div>
+                            <span class="text-2xl">🚗</span>
+                            <h3 class="font-amiri text-xl font-bold text-[#7a1c32] mt-1">خروجة على مزاجك</h3>
+                            <p class="text-xs text-[#4f101f]/80 mt-1">إنتي تختاري المكان والوقت وعليا الباقي كله.</p>
+                        </div>
+                        <button type="button" onclick="redeemCoupon('coupon-1')" class="w-full py-2 rounded-full bg-[#7a1c32] text-white text-xs font-medium cursor-pointer hover:bg-[#5e1425] transition">استخدمي الكوبون ✨</button>
+                    </div>
+                    <div class="coupon-ticket rounded-2xl p-5 flex flex-col justify-between gap-3" id="coupon-2">
+                        <div>
+                            <span class="text-2xl">🤝</span>
+                            <h3 class="font-amiri text-xl font-bold text-[#7a1c32] mt-1">صلح فوري</h3>
+                            <p class="text-xs text-[#4f101f]/80 mt-1">مهما كنت زعلانة، الكوبون ده يمحي الزعل فوراً ومعاه أنا آسف.</p>
+                        </div>
+                        <button type="button" onclick="redeemCoupon('coupon-2')" class="w-full py-2 rounded-full bg-[#7a1c32] text-white text-xs font-medium cursor-pointer hover:bg-[#5e1425] transition">استخدمي الكوبون ✨</button>
+                    </div>
+                    <div class="coupon-ticket rounded-2xl p-5 flex flex-col justify-between gap-3" id="coupon-3">
+                        <div>
+                            <span class="text-2xl">🎁</span>
+                            <h3 class="font-amiri text-xl font-bold text-[#7a1c32] mt-1">هدية مفاجئة</h3>
+                            <p class="text-xs text-[#4f101f]/80 mt-1">تقدري تطلبيني أجيبلك هدية تفرح قلبك من غير مناسبة.</p>
+                        </div>
+                        <button type="button" onclick="redeemCoupon('coupon-3')" class="w-full py-2 rounded-full bg-[#7a1c32] text-white text-xs font-medium cursor-pointer hover:bg-[#5e1425] transition">استخدمي الكوبون ✨</button>
+                    </div>
+                    <div class="coupon-ticket rounded-2xl p-5 flex flex-col justify-between gap-3" id="coupon-4">
+                        <div>
+                            <span class="text-2xl">🍽️</span>
+                            <h3 class="font-amiri text-xl font-bold text-[#7a1c32] mt-1">أكتر أكلة بتحبيها</h3>
+                            <p class="text-xs text-[#4f101f]/80 mt-1">عزومة مخصوص على أكتر أكلة إنتي بتعشقيها في الدنيا.</p>
+                        </div>
+                        <button type="button" onclick="redeemCoupon('coupon-4')" class="w-full py-2 rounded-full bg-[#7a1c32] text-white text-xs font-medium cursor-pointer hover:bg-[#5e1425] transition">استخدمي الكوبون ✨</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CUTE QUIZ ABOUT US -->
+            <div class="luxury-card rounded-3xl p-6 sm:p-9 text-center">
+                <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-[#7a1c32] mb-2">
+                    اختبار صغير عننا 😌
+                </h2>
+                <p class="text-xs sm:text-sm text-[#7a1c32]/75 mb-5">
+                    3 أسئلة خفيفة عشان نشوف شاطرة قد إيه
+                </p>
+                <div id="quiz-box" class="bg-white/90 border border-[#d4af37]/45 rounded-2xl p-5 sm:p-6 max-w-lg mx-auto">
+                    <div id="quiz-box" class="bg-white/90 border border-[#d4af37]/45 rounded-2xl p-5 sm:p-6 max-w-lg mx-auto">
+                    <div id="quiz-progress" class="text-xs font-semibold text-[#d4af37] mb-2">سؤال 1 من 3</div>
+                    <h3 id="quiz-question" class="font-amiri text-2xl font-bold text-[#7a1c32] mb-4"></h3>
+                    <div id="quiz-options" class="space-y-2.5"></div>
+                    <p id="quiz-feedback" class="hidden mt-4 text-sm font-medium text-[#7a1c32]"></p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ===================================================== -->
+        <!-- SECTION 4: INTERACTIVE WISHES CARD                    -->
+        <!-- ===================================================== -->
+        <section id="wishes" class="reveal visible">
+            <div class="luxury-card rounded-3xl p-6 sm:p-10 text-center">
+                <span class="text-3xl inline-block mb-2">✨</span>
+                <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-[#7a1c32] mb-2">
+                    أمنيتك إيه في سنتنا الجديدة يا هجورتي؟
+                </h2>
+                <p class="text-sm text-[#7a1c32]/75 mb-6">
+                    اختاري الأمنيات اللي تحبيها، أو اكتبي أمنيتك الخاصة بنفسك
+                </p>
+
+                <!-- Selectable Wish Chips -->
+                <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-6" id="wish-chips">
+                    <button type="button" class="wish-chip px-4 py-2 rounded-full bg-white border border-[#d4af37]/50 text-[#7a1c32] text-sm font-medium transition cursor-pointer">
+                        نفضل سوا دايماً
+                    </button>
+                    <button type="button" class="wish-chip px-4 py-2 rounded-full bg-white border border-[#d4af37]/50 text-[#7a1c32] text-sm font-medium transition cursor-pointer">
+                        ربنا يجمعنا في بيتنا على خير
+                    </button>
+                    <button type="button" class="wish-chip px-4 py-2 rounded-full bg-white border border-[#d4af37]/50 text-[#7a1c32] text-sm font-medium transition cursor-pointer">
+                        ضحكتنا ما تفارقناش
+                    </button>
+                    <button type="button" class="wish-chip px-4 py-2 rounded-full bg-white border border-[#d4af37]/50 text-[#7a1c32] text-sm font-medium transition cursor-pointer">
+                        نجاح وراحة بال لينا
+                    </button>
+                    <button type="button" class="wish-chip px-4 py-2 rounded-full bg-white border border-[#d4af37]/50 text-[#7a1c32] text-sm font-medium transition cursor-pointer">
+                        سفرية حلوة سوا
+                    </button>
+                    <button type="button" class="wish-chip px-4 py-2 rounded-full bg-white border border-[#d4af37]/50 text-[#7a1c32] text-sm font-medium transition cursor-pointer">
+                        كل حاجة حلوة ليكي
+                    </button>
+                </div>
+
+                <!-- Optional Custom Wish Input -->
+                <div class="max-w-lg mx-auto mb-6">
+                    <textarea id="custom-wish" rows="3" placeholder="لو في أمنية خاصة في قلبك اكتبيها هنا يا بنوتي... 💌" class="w-full rounded-2xl border border-[#d4af37]/50 bg-white/90 px-4 py-3 text-sm text-[#4f101f] focus:outline-none focus:ring-2 focus:ring-[#7a1c32]/30 resize-none"></textarea>
+                </div>
+
+                <button id="confirm-wish-btn" type="button" class="px-8 py-3.5 rounded-full bg-gradient-to-r from-[#7a1c32] to-[#9e2a47] hover:from-[#5e1425] hover:to-[#7a1c32] text-white text-base font-medium shadow-lg hover:shadow-xl transition transform active:scale-95 cursor-pointer">
+                    تأكيد أمنياتي ❤️
+                </button>
+
+                <!-- Confirmation Box -->
+                <div id="wish-confirmation" class="hidden mt-6 p-5 rounded-2xl bg-[#f9ebe9] border border-[#d4af37]/60 text-[#7a1c32]">
+                    <p class="font-amiri text-xl sm:text-2xl font-bold mb-1">
+                        أمنياتك وصلت لقلبي يا بنوتي.. وإن شاء الله هحققلك كل اللي تتمنيه ❤️
+                    </p>
+                    <p id="selected-wishes-summary" class="text-xs sm:text-sm text-[#7a1c32]/80 mt-2"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-xs sm:text-sm text-[#7a1c32]/70 pt-4">
+            <p class="font-amiri text-lg text-[#7a1c32]">معمولة بكل حب عشانك.. يا قطتي 💗</p>
+            <p class="mt-1">1 يناير 2027 • محمود &amp; هاجر</p>
+        </footer>
+
+        </div> <!-- End #inside-envelope-content -->
+
+    </main>
+
+    <script>
+        /* =========================================================
+           0. PASSCODE GATE LOGIC (Engagement Date: 31/8/2026)
+        ========================================================= */
+        const passcodeGate = document.getElementById('passcode-gate');
+        const passcodeInput = document.getElementById('passcode-input');
+        const passcodeError = document.getElementById('passcode-error');
+        const unlockBtn = document.getElementById('unlock-btn');
+        const hugOverlay = document.getElementById('hug-overlay');
+        const closeHugBtn = document.getElementById('close-hug-btn');
+
+        function checkPasscode() {
+            const val = passcodeInput.value.trim().replace(/\s+/g, '');
+            const validCodes = ['3108', '31/8', '31/08', '31-8', '31-08', '31/8/2026', '31/08/2026', '31-8-2026'];
+            if (validCodes.includes(val)) {
+                passcodeError.classList.add('hidden');
+                passcodeGate.classList.add('unlocked');
+                startRomanticMusic();
+                launchHeartBurst();
+            } else {
+                passcodeError.classList.remove('hidden');
+                passcodeInput.classList.remove('shake');
+                void passcodeInput.offsetWidth;
+                passcodeInput.classList.add('shake');
+                passcodeInput.focus();
+            }
+        }
+
+        if (unlockBtn) {
+            unlockBtn.addEventListener('click', checkPasscode);
+        }
+        if (passcodeInput) {
+            passcodeInput.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    checkPasscode();
+                }
+            });
+        }
+
+        /* =========================================================
+           1. ULTRA-SOFT SEAMLESS AMBIENT PAD (Zero Clicks/Pops)
+        ========================================================= */
+        let audioCtx = null;
+        let masterGain = null;
+        let isMusicPlaying = false;
+        let melodyTimer = null;
+        let nextChordTime = 0;
+        let chordIdx = 0;
+
+        const musicToggleBtn = document.getElementById('music-toggle-btn');
+        const musicIcon = document.getElementById('music-icon');
+
+        // Soft, warm chord progression (Fmaj7 -> Dm7 -> Bbmaj7 -> Cmaj7)
+        const ambientChords = [
+            [174.61, 220.00, 261.63, 329.63], // Fmaj7
+            [146.83, 220.00, 261.63, 349.23], // Dm7
+            [116.54, 174.61, 220.00, 293.66], // Bbmaj7
+            [130.81, 196.00, 246.94, 293.66]  // Cmaj9
+        ];
+
+        function scheduleChord(freqs, startTime, duration) {
+            if (!audioCtx || !masterGain) return;
+            freqs.forEach((freq, i) => {
+                const osc = audioCtx.createOscillator();
+                const filter = audioCtx.createBiquadFilter();
+                const gain = audioCtx.createGain();
+
+                // Pure sine wave for zero harshness
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(freq, startTime);
+
+                // Warm low-pass filter so it stays soft and dreamy
+                filter.type = 'lowpass';
+                filter.frequency.setValueAtTime(480, startTime);
+
+                // Very slow fade-in and fade-out to overlap seamlessly with no cutting
+                const peak = i === 0 ? 0.045 : 0.025;
+                gain.gain.setValueAtTime(0.0001, startTime);
+                gain.gain.linearRampToValueAtTime(peak, startTime + 1.8);
+                gain.gain.linearRampToValueAtTime(peak * 0.7, startTime + duration - 2.0);
+                gain.gain.linearRampToValueAtTime(0.0001, startTime + duration);
+
+                osc.connect(filter);
+                filter.connect(gain);
+                gain.connect(masterGain);
+
+                osc.start(startTime);
+                osc.stop(startTime + duration + 0.1);
+            });
+        }
+
+        function scheduler() {
+            if (!isMusicPlaying || !audioCtx) return;
+            // Use audioCtx.currentTime instead of setTimeout jitter to prevent cutting
+            while (nextChordTime < audioCtx.currentTime + 2.0) {
+                const chord = ambientChords[chordIdx % ambientChords.length];
+                // 6.5s duration overlapping every 4.5s = completely continuous sound
+                scheduleChord(chord, nextChordTime, 6.5);
+                nextChordTime += 4.5;
+                chordIdx++;
+            }
+            melodyTimer = requestAnimationFrame(scheduler);
+        }
+
+        function startRomanticMusic() {
+            if (isMusicPlaying) return;
+            if (!audioCtx) {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                audioCtx = new AudioContextClass();
+                masterGain = audioCtx.createGain();
+                masterGain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+                masterGain.connect(audioCtx.destination);
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+            isMusicPlaying = true;
+            musicIcon.textContent = '🎵';
+            masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+            masterGain.gain.linearRampToValueAtTime(1.0, audioCtx.currentTime + 1.2);
+            nextChordTime = audioCtx.currentTime + 0.05;
+            scheduler();
+        }
+
+        function stopRomanticMusic() {
+            isMusicPlaying = false;
+            cancelAnimationFrame(melodyTimer);
+            musicIcon.textContent = '🔇';
+            if (masterGain && audioCtx) {
+                masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+                masterGain.gain.linearRampToValueAtTime(0.0001, audioCtx.currentTime + 0.8);
+            }
+        }
+
+        musicToggleBtn.addEventListener('click', () => {
+            if (isMusicPlaying) {
+                stopRomanticMusic();
+            } else {
+                startRomanticMusic();
+            }
+        });
+
+        if (closeHugBtn && hugOverlay) {
+            closeHugBtn.addEventListener('click', () => {
+                hugOverlay.classList.remove('show');
+            });
+        }
+
+        const bgCanvas = document.getElementById('bg-canvas');
+        const bgCtx = bgCanvas.getContext('2d');
+        const burstCanvas = document.getElementById('burst-canvas');
+        const burstCtx = burstCanvas.getContext('2d');
+        let bgParticles = [];
+
+        function resizeCanvases() {
+            bgCanvas.width = window.innerWidth;
+            bgCanvas.height = window.innerHeight;
+            burstCanvas.width = window.innerWidth;
+            burstCanvas.height = window.innerHeight;
+        }
+
+        function initBgParticles() {
+            bgParticles = [];
+            const count = 28;
+            for (let i = 0; i < count; i++) {
+                bgParticles.push({
+                    x: Math.random() * bgCanvas.width,
+                    y: Math.random() * bgCanvas.height,
+                    size: Math.random() * 8 + 4,
+                    speedY: Math.random() * 0.45 + 0.15,
+                    drift: (Math.random() - 0.5) * 0.3,
+                    alpha: Math.random() * 0.35 + 0.1,
+                    isHeart: Math.random() > 0.45,
+                    color: Math.random() > 0.5 ? '#d4af37' : '#d48c95'
+                });
+            }
+        }
+
+        function drawMiniHeart(ctx, x, y, size, color, alpha) {
+            ctx.save();
+            ctx.translate(x, y);
+            ctx.globalAlpha = alpha;
+            ctx.fillStyle = color;
+            ctx.beginPath();
+            const top = size * 0.3;
+            ctx.moveTo(0, top);
+            ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, top);
+            ctx.bezierCurveTo(-size / 2, (size + top) / 2, 0, (size + top) / 1.1, 0, size);
+            ctx.bezierCurveTo(0, (size + top) / 1.1, size / 2, (size + top) / 2, size / 2, top);
+            ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, top);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+        }
+
+        function animateBg() {
+            bgCtx.clearRect(0, 0, bgCanvas.width, bgCanvas.height);
+            bgParticles.forEach(p => {
+                p.y -= p.speedY;
+                p.x += p.drift;
+                if (p.y < -20) {
+                    p.y = bgCanvas.height + 20;
+                    p.x = Math.random() * bgCanvas.width;
+                }
+                if (p.isHeart) {
+                    drawMiniHeart(bgCtx, p.x, p.y, p.size * 1.4, p.color, p.alpha);
+                } else {
+                    bgCtx.save();
+                    bgCtx.globalAlpha = p.alpha;
+                    bgCtx.fillStyle = p.color;
+                    bgCtx.beginPath();
+                    bgCtx.arc(p.x, p.y, p.size * 0.3, 0, Math.PI * 2);
+                    bgCtx.fill();
+                    bgCtx.restore();
+                }
+            });
+            requestAnimationFrame(animateBg);
+        }
+
+        /* =========================================================
+           3. CELEBRATION HEART & CONFETTI BURST CANVAS
+        ========================================================= */
+        let burstParticles = [];
+        let burstAnimId = null;
+
+        function launchHeartBurst() {
+            const colors = ['#7a1c32', '#d4af37', '#e5b7b1', '#b5384f', '#f4a6b2'];
+            const originX = window.innerWidth / 2;
+            const originY = window.innerHeight * 0.45;
+            for (let i = 0; i < 65; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const speed = Math.random() * 7 + 3;
+                burstParticles.push({
+                    x: originX,
+                    y: originY,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed - Math.random() * 4,
+                    size: Math.random() * 14 + 8,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    gravity: 0.14,
+                    alpha: 1,
+                    isHeart: Math.random() > 0.25
+                });
+            }
+            if (!burstAnimId) animateBurst();
+        }
+
+        function animateBurst() {
+            burstCtx.clearRect(0, 0, burstCanvas.width, burstCanvas.height);
+            burstParticles.forEach((p, idx) => {
+                p.vy += p.gravity;
+                p.x += p.vx;
+                p.y += p.vy;
+                p.alpha -= 0.008;
+                if (p.alpha <= 0 || p.y > burstCanvas.height + 30) {
+                    burstParticles.splice(idx, 1);
+                    return;
+                }
+                if (p.isHeart) {
+                    drawMiniHeart(burstCtx, p.x, p.y, p.size, p.color, p.alpha);
+                } else {
+                    burstCtx.save();
+                    burstCtx.globalAlpha = p.alpha;
+                    burstCtx.fillStyle = p.color;
+                    burstCtx.fillRect(p.x, p.y, p.size * 0.5, p.size * 0.5);
+                    burstCtx.restore();
+                }
+            });
+            if (burstParticles.length > 0) {
+                burstAnimId = requestAnimationFrame(animateBurst);
+            } else {
+                burstAnimId = null;
+            }
+        }
+
+        /* =========================================================
+           3. ENVELOPE OPENING LOGIC
+        ========================================================= */
+        const envelope = document.getElementById('envelope');
+        const openBtn = document.getElementById('open-envelope-btn');
+        const letterCard = document.getElementById('letter-card');
+        const insideEnvelopeContent = document.getElementById('inside-envelope-content');
+        let isEnvelopeOpened = false;
+
+        function openEnvelope() {
+            if (isEnvelopeOpened) return;
+            isEnvelopeOpened = true;
+            envelope.classList.add('opened');
+            openBtn.classList.add('opacity-0', 'pointer-events-none');
+            launchHeartBurst();
+
+            setTimeout(() => {
+                letterCard.classList.remove('hidden');
+                insideEnvelopeContent.classList.remove('hidden');
+                requestAnimationFrame(() => {
+                    letterCard.classList.remove('opacity-0', 'translate-y-6');
+                    insideEnvelopeContent.classList.remove('opacity-0');
+                    letterCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                });
+            }, 650);
+        }
+
+        envelope.addEventListener('click', openEnvelope);
+        openBtn.addEventListener('click', openEnvelope);
+
+        /* =========================================================
+           6. SINGLE INTERACTIVE CARD ("حاجات كتير بحبها فيكي" - 20 Items)
+        ========================================================= */
+        const loveNotes = [
+            { emoji: "😊", title: "ضحكتك", text: "بتنسيني أي تعب وبترد فيا الروح وتنور يومي كله." },
+            { emoji: "💗", title: "طيبة قلبك", text: "قلبك صافي وحنيتك عليا ملهاش زي في الدنيا دي." },
+                        { emoji: "🫶", title: "وقفتك جنبي", text: "دايماً سند ليا في ضهري ومطمناني إنك مش هتسيبيني أبداً." },
+            { emoji: "😌", title: "دلعك", text: "دلعك وعنادك اللطيف بيخلوني أحبك أكتر وأكتر كل يوم." },
+            { emoji: "✨", title: "وجودك في حياتي", text: "وجودك لوحده بيخلي أي يوم عادي يبقى أحلى يوم." },
+            { emoji: "🏡", title: "بيتنا اللي بنبنيه", text: "كل تفاصيل بيتنا سوا بحبها عشان إنتي هتكوني فيه." },
+            { emoji: "👀", title: "نظرة عينيكي", text: "فيها أمان وراحة مش بلاقيه في أي مكان تاني." },
+            { emoji: "🎶", title: "صوتك", text: "أكتر حاجة مريحة بسمعها في يومي وبتطمن قلبي." },
+            { emoji: "🌸", title: "صوتك وإنتي بتدعيلي", text: "دعواتك ليا بحس إنها بتفتحلي أبواب الخير كلها." },
+            { emoji: "💞", title: "إنك صاحبتي", text: "إنتي مش بس خطيبتي.. إنتي صاحبتي المقربة وأقرب حد ليا." },
+            { emoji: "💌", title: "فهمك ليا", text: "بتفهميني من غير ما أتكلم وبتحسي بيا دايماً." },
+            { emoji: "😂", title: "خفة دمك", text: "هزارك وكلامك اللي بيخلوني أضحك من قلبي بجد." },
+            { emoji: "🚀", title: "تشجيعك ليا", text: "دايماً في ضهري وبتشجعيني أبقى أحسن نسخة من نفسي." },
+            { emoji: "🌷", title: "اهتمامك بتفاصيلي", text: "بتسألي عليا وتهتمي بأدق تفاصيل يومي." },
+            { emoji: "🌹", title: "شياكتك وذوقك", text: "دايماً بتبهريني بذوقك الحلو وشياكتك اللي ملهاش حل." },
+            { emoji: "☀️", title: "البهجة في يومي", text: "بتعرفي إزاي تطلعيلي الابتسامة حتى في أصعب الأوقات." },
+            { emoji: "🤍", title: "نية قلبك", text: "قلبك أبيض ونيتك حلوة مع كل الناس اللي حواليكي." },
+            { emoji: "🎉", title: "إنك بداية سنتي", text: "عيد ميلادك يوم 1/1 عشان تكوني أجمل بداية في عمري كله." },
+            { emoji: "🤲", title: "حلمنا الواحد", text: "كل خطوة بنخطيها سوا بتخليني أتأكد إني اخترت صح." },
+            { emoji: "👑", title: "إنك هجورتي", text: "ببساطة مفيش في الدنيا زيك.. إنتي أجمل حاجة حصلتلي ❤️" }
+        ];
+
+        let currentLoveIndex = -1;
+        const loveCardEl = document.getElementById('single-love-card');
+        const loveEmojiEl = document.getElementById('love-note-emoji');
+        const loveTitleEl = document.getElementById('love-note-title');
+        const loveTextEl = document.getElementById('love-note-text');
+        const loveCounterEl = document.getElementById('love-note-counter');
+        const nextLoveBtn = document.getElementById('next-love-note-btn');
+
+        nextLoveBtn.addEventListener('click', () => {
+            currentLoveIndex = (currentLoveIndex + 1) % loveNotes.length;
+            const note = loveNotes[currentLoveIndex];
+
+            loveCardEl.classList.remove('reason-pop');
+            void loveCardEl.offsetWidth; // trigger reflow for smooth animation
+
+            loveEmojiEl.textContent = note.emoji;
+            loveTitleEl.textContent = note.title;
+            loveTextEl.textContent = note.text;
+            loveCounterEl.textContent = `${currentLoveIndex + 1} / ${loveNotes.length}`;
+
+            loveCardEl.classList.add('reason-pop');
+            launchHeartBurst(); // Celebrate with lots of hearts on every click!
+        });
+
+        /* =========================================================
+           7. INTERACTIVE WISHES CARD
+        ========================================================= */
+        const wishChips = document.querySelectorAll('.wish-chip');
+        wishChips.forEach(chip => {
+            chip.addEventListener('click', () => chip.classList.toggle('selected'));
+        });
+
+        document.getElementById('confirm-wish-btn').addEventListener('click', () => {
+            const selected = [...document.querySelectorAll('.wish-chip.selected')].map(el => el.textContent.trim());
+            const custom = document.getElementById('custom-wish').value.trim();
+            if (custom) selected.push(custom);
+
+            const confirmBox = document.getElementById('wish-confirmation');
+            const summary = document.getElementById('selected-wishes-summary');
+            if (selected.length > 0) {
+                summary.textContent = "أمنياتك: " + selected.join(" • ");
+            } else {
+                summary.textContent = "كل أمنياتك في قلبي حتى لو مكتبتيهاش ❤️";
+            }
+            confirmBox.classList.remove('hidden');
+            confirmBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            launchHeartBurst();
+
+            // Wait 4.5 seconds so she can comfortably read the confirmation message before the big hug screen
+            setTimeout(() => {
+                const hugOverlay = document.getElementById('hug-overlay');
+                hugOverlay.classList.remove('show');
+                void hugOverlay.offsetWidth;
+                hugOverlay.classList.add('show');
+                setTimeout(launchHeartBurst, 900);
+                setTimeout(launchHeartBurst, 1900);
+            }, 4500);
+        });
+
+        document.getElementById('close-hug-btn').addEventListener('click', () => {
+            document.getElementById('hug-overlay').classList.remove('show');
+        });
+
+        /* =========================================================
+           8. SCROLL REVEAL OBSERVER
+        ========================================================= */
+        function updateFirstMetCounter() {
+            const start = new Date('2026-06-26T00:00:00');
+            const now = new Date();
+            const diff = Math.max(0, now - start);
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const mins = Math.floor((diff / (1000 * 60)) % 60);
+            const secs = Math.floor((diff / 1000) % 60);
+            const dEl = document.getElementById('cnt-days');
+            if (!dEl) return;
+            dEl.textContent = days;
+            document.getElementById('cnt-hours').textContent = hours;
+            document.getElementById('cnt-mins').textContent = mins;
+            document.getElementById('cnt-secs').textContent = secs;
+        }
+        setInterval(updateFirstMetCounter, 1000);
+        updateFirstMetCounter();
+
+        /* =========================================================
+           11. OPEN WHEN LETTERS LOGIC
+        ========================================================= */
+        const openWhenData = {
+            sad: {
+                emoji: '🥺',
+                title: 'لما تكوني زعلانة',
+                body: 'حقك عليا يا قطتي لو في أي حاجة في الدنيا دي ضايقتك أو خلت قلبك يزعل لحظة واحدة.. أنا عمري ما أهون عليا أشوف ضحكتك رايحة أو عينيكي متضايقة. عايزك تعرفي إنك مش لوحدك أبداً، وإن أنا دايماً في ضهرك وسندك، ومهما كانت المشكلة أو الزعل كبير، هيهون لما نتكلم سوا. خدي نفس عميق، وابعدي عن أي حاجة بتضايقك، وتعالي احكيلي كل اللي جواكي من غير ما تخبي حاجة.. وأنا هسمعك وهراضيكي وهعمل المستحيل عشان ترجعلي ضحكتك اللي بترد فيا الروح تاني. بحبك أوي يا هجورتي ❤️'
+            },
+            miss: {
+                emoji: '💭',
+                title: 'لما توحشيني',
+                body: 'لو فتحتي الرسالة دي دلوقتي، فاعرفي إنك في نفس اللحظة دي بالظبط وحشتيني أكتر بكتير مما تتخيلي، وإنك في بالي ومش بتروحي عن تفكيري ثانية! بحب أوي تفاصيلنا سوا، وصوتك، وهزارك، وكل لحظة بنقضيها مع بعض. أول ما تشوفي الكلام ده ابعتيلي رسالة دلوقتي أو رني عليا حتى لو مش هنتكلم كتير، مجرد ما أسمع صوتك يومي بيتصلح وقلبي بيطمن. ويا رب يجمعنا في بيتنا الواحد قريب أوي عشان مفيش مسافة تبعدنا عن بعض تاني أبداً يا قطتي 💗'
+            },
+            tired: {
+                emoji: '🤍',
+                title: 'لما تحسي إنك تعبانة',
+                body: 'معلش يا بنوتي يا شاطرة، أنا عارف إنك قوية وبتعملي كل اللي عليكي وزيادة عشان تبقي أحسن حاجة دايماً. بس مش عيب أبداً إنك تتعبي أو تاخدي نفس وترتاحي شوية. سيبي أي حاجة في إيدك، واشربي حاجة دافية بتحبيها، وخلي بالك من نفسك عشان صحتك وراحتك عندي أهم من الدنيا كلها. افتكري إن كل حاجة صعبة هتعدي وهتبقى مجرد ذكرى هنضحك عليها سوا بعدين، وأنا دايماً فخور بيكي وبكل خطوة بتخطيها، وجنبك دايماً بدعيلك وبسندك ❤️'
+            },
+            happy: {
+                emoji: '🥰',
+                title: 'لما تكوني مبسوطة',
+                body: 'يا رب تفضلي دايماً مبسوطة ومرتاحة وضحكتك منورة الدنيا كلها زي ما هي منورة حياتي! فرحتك هي أكتر حاجة بتفرحني وبتطمن قلبي في الدنيا دي، وفعلاً يومي بيحلو أول ما أعرف إنك مبسوطة. احكيلي فوراً إيه اللي فرحك عشان أفرح معاكي ونحتفل بيه سوا، وافتكري دايماً إنك تستاهلي كل الفرح وكل الحاجات الحلوة اللي في الدنيا يا قطتي.. وعقبال ما أفرح بيكي دايماً وإحنا سوا في بيت واحد يا أجمل هجورتي 🎉💗'
+            }
+        };
+
+        function openWhenLetter(key) {
+            const data = openWhenData[key];
+            if (!data) return;
+            document.getElementById('ow-emoji').textContent = data.emoji;
+            document.getElementById('ow-title').textContent = data.title;
+            document.getElementById('ow-body').textContent = data.body;
+            document.getElementById('open-when-modal').classList.add('show');
+            launchHeartBurst();
+        }
+        function closeOpenWhenModal() {
+            document.getElementById('open-when-modal').classList.remove('show');
+        }
+
+        /* =========================================================
+           12. LOVE COUPONS LOGIC
+        ========================================================= */
+        function redeemCoupon(id) {
+            const el = document.getElementById(id);
+            if (!el || el.classList.contains('redeemed')) return;
+            el.classList.add('redeemed');
+            const btn = el.querySelector('button');
+            btn.textContent = 'تم الاستخدام ❤️ (ابعتيلي سكرين شوت!)';
+            btn.classList.remove('bg-[#7a1c32]');
+            btn.classList.add('bg-[#d4af37]', 'text-[#4f101f]');
+            launchHeartBurst();
+        }
+
+        /* =========================================================
+           13. CUTE QUIZ LOGIC
+        ========================================================= */
+        const quizQuestions = [
+            {
+                q: 'مين فينا اللي بيحب التاني أكتر؟',
+                options: ['أنا (هاجر)', 'محمود', 'إحنا الاتنين بنفس القدر'],
+                answer: 1,
+                winMsg: 'طبعاً أنا اللي بحبك أكتر يا هجورتي.. ده مفيهاش نقاش ❤️'
+            },
+            {
+                q: 'إيه أكتر حاجة بتخليني أبتسم على طول؟',
+                options: ['ضحكتك', 'الأكل الحلو', 'النوم'],
+                answer: 0,
+                winMsg: 'ضحكتك طبعاً.. بترد فيا الروح ✨'
+            },
+            {
+                q: 'إيه أحلى يوم في السنة كلها؟',
+                options: ['أول يوم في الإجازة', 'يوم 1/1 عيد ميلادك', 'أي يوم عادي'],
+                answer: 1,
+                winMsg: 'أكيد يوم 1/1 عشان إنتي اتولدتي فيه يا بنوتي حبيبتي 🎉'
+            }
+        ];
+        let currentQuizIdx = 0;
+
+        function renderQuiz() {
+            const qBox = document.getElementById('quiz-box');
+            const prog = document.getElementById('quiz-progress');
+            const qText = document.getElementById('quiz-question');
+            const optsEl = document.getElementById('quiz-options');
+            const fb = document.getElementById('quiz-feedback');
+            if (!qBox) return;
+
+            if (currentQuizIdx >= quizQuestions.length) {
+                prog.textContent = 'النتيجة النهائية 🎉';
+                qText.textContent = 'إنتي كسبتي قلبي كله 100% ❤️';
+                optsEl.innerHTML = `<button type="button" onclick="currentQuizIdx=0;renderQuiz();" class="px-6 py-2.5 rounded-full bg-[#7a1c32] text-white text-sm font-medium cursor-pointer">العبي تاني</button>`;
+                fb.classList.add('hidden');
+                launchHeartBurst();
+                return;
+            }
+
+            const item = quizQuestions[currentQuizIdx];
+            prog.textContent = `سؤال ${currentQuizIdx + 1} من ${quizQuestions.length}`;
+            qText.textContent = item.q;
+            fb.classList.add('hidden');
+            optsEl.innerHTML = '';
+
+            item.options.forEach((opt, i) => {
+                const b = document.createElement('button');
+                b.type = 'button';
+                b.className = 'w-full py-2.5 px-4 rounded-full bg-[#f9ebe9] hover:bg-[#7a1c32] hover:text-white border border-[#d4af37]/50 text-[#7a1c32] text-sm font-medium transition cursor-pointer';
+                b.textContent = opt;
+                b.onclick = () => {
+                    fb.textContent = item.winMsg;
+                    fb.classList.remove('hidden');
+                    launchHeartBurst();
+                    setTimeout(() => {
+                        currentQuizIdx++;
+                        renderQuiz();
+                    }, 1500);
+                };
+                optsEl.appendChild(b);
+            });
+        }
+        renderQuiz();
+
+        // Init Canvases
+        window.addEventListener('resize', resizeCanvases);
+        window.addEventListener('load', () => {
+            resizeCanvases();
+            initBgParticles();
+            animateBg();
+        });
+    </script>
+</body>
+</html>
+```
